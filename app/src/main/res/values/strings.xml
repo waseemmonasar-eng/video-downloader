@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">منزّل الفيديو</string>
+    <string name="title">منزّل الفيديو 🎬</string>
+    <string name="subtitle">الصق رابط فيديو من يوتيوب أو فيسبوك أو إنستغرام أو تيك توك أو X، واختر الجودة، وبينزل على تلفونك.</string>
+    <string name="url_hint">الصق رابط الفيديو هنا…</string>
+    <string name="paste">لصق</string>
+    <string name="quality_label">الجودة:</string>
+    <string name="download">⬇️ تنزيل الفيديو</string>
+    <string name="cancel">إلغاء</string>
+    <string name="update_engine">تحديث محرك التنزيل</string>
+    <string name="open_file">فتح الملف المنزّل</string>
+    <string name="preparing">جارٍ تجهيز محرك التنزيل… أول مرة بس بياخذ شوية وقت.</string>
+    <string name="ready">جاهز. الصق الرابط واضغط تنزيل.</string>
+    <string name="saved_in">بينحفظ في مجلد التنزيلات: Download/WaseemDownloader</string>
+</resources>
