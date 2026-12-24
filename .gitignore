@@ -1,0 +1,17 @@
+# Gradle / Android build output
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# APKs are built by GitHub Actions, not committed
+*.apk
+*.aab
+
+# OS files
+.DS_Store
